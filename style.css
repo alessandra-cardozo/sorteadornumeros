@@ -1,0 +1,252 @@
+/* ---------------------------- */
+/* VARIÁVEIS DO TEMA */
+/* ---------------------------- */
+:root {
+    --cor-principal: #1875E8;
+    --cor-destaque: #3ca0ff;
+    --bg-card: rgba(255,255,255,0.05);
+    --bg-input: #ffffff;
+    --texto: #ffffff;
+}
+
+/* MODO CLARO */
+body.light {
+    --bg-card: rgba(255,255,255,0.8);
+    --bg-input: #ffffff;
+    --texto: #000000;
+}
+
+body.light * {
+    color: var(--texto);
+}
+
+/* ---------------------------- */
+/* RESET */
+/* ---------------------------- */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: var(--texto);
+}
+
+body {
+    background: linear-gradient(#1354A5 0%, #041832 33.33%, #041832 66.67%, #01080E 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    transition: .3s;
+}
+
+body::before {
+    background-image: url("img/code.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: .4;
+}
+
+/* ---------------------------- */
+/* BOTÃO TEMA */
+/* ---------------------------- */
+
+.tema-botao {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 16px;
+    border-radius: 20px;
+    background: var(--cor-principal);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.tema-botao:hover {
+    background: var(--cor-destaque);
+}
+
+/* ---------------------------- */
+/* CONTAINER */
+/* ---------------------------- */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 50vh;
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid var(--cor-principal);
+    background: var(--bg-card);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    backdrop-filter: blur(8px);
+    overflow: hidden;
+}
+
+.container__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* ---------------------------- */
+/* TEXTOS */
+/* ---------------------------- */
+
+.container__texto span {
+    color: var(--cor-principal);
+}
+
+h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 56px;
+    line-height: 100%;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.texto__paragrafo {
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+}
+
+/* ADICIONADO: aumenta o espaço abaixo dos botões */
+#resultado {
+    margin-top: 30px;
+}
+
+/* ---------------------------- */
+/* CAMPOS */
+/* ---------------------------- */
+
+.container__campo {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    gap: 20px;
+}
+
+.container__input {
+    width: 140px;
+    height: 65px;
+    border-radius: 16px;
+    border: 2px solid var(--cor-principal);
+    background: var(--bg-input);
+    color: var(--cor-principal);
+    padding: 1rem;
+    font-size: 20px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.container__input:focus {
+    transform: scale(1.05);
+    border-color: var(--cor-destaque);
+}
+
+/* ---------------------------- */
+/* BOTÕES */
+/* ---------------------------- */
+
+.container__botoes {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.container__botao,
+.container__botao-desabilitado {
+    padding: 16px 24px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 250px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    transition: .3s;
+}
+
+.container__botao {
+    background: var(--cor-principal);
+    cursor: pointer;
+}
+
+.container__botao:hover {
+    background: var(--cor-destaque);
+    transform: translateY(-3px);
+}
+
+.container__botao-desabilitado {
+    background: #666;
+    cursor: not-allowed;
+    opacity: .5;
+}
+
+/* ---------------------------- */
+/* IMAGEM */
+/* ---------------------------- */
+
+.container__imagem-pessoa {
+    max-width: 380px;
+    height: auto;
+}
+
+/* ---------------------------- */
+/* ANIMAÇÕES */
+/* ---------------------------- */
+
+.fade {
+    animation: fade .5s ease forwards;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* ---------------------------- */
+/* RESPONSIVIDADE */
+/* ---------------------------- */
+
+@media (max-width: 992px) {
+    .container__conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container__campo {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .container__input {
+        width: 100%;
+    }
+
+    h1 { font-size: 45px; }
+    .texto__paragrafo { font-size: 24px; }
+
+    .container__imagem-pessoa {
+        max-width: 250px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 { font-size: 36px; }
+    .texto__paragrafo { font-size: 20px; }
+    .container__imagem-pessoa { max-width: 180px; }
+}
+
+@media (max-width: 380px) {
+    h1 { font-size: 30px; }
+}

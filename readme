@@ -1,0 +1,94 @@
+✔️ **Modo claro e escuro**
+✔️ **Sem som** (removi a referência ao som)
+✔️ Emojis
+✔️ Texto profissional e bonito
+
+Se quiser, faço também uma **versão mais longa**, **versão curta**, ou **versão com imagens/GIF**. 💙
+
+---
+
+# 🎲 Sorteador de Números
+
+Um sorteador moderno, simples e totalmente responsivo, desenvolvido com **HTML, CSS e JavaScript**.
+Permite definir intervalos, sortear números sem repetição e alternar entre **tema claro e escuro** com apenas um clique.
+
+---
+
+## ✨ Funcionalidades
+
+* 🔢 **Sorteio dentro de um intervalo** — escolha o número inicial e final.
+* 🎰 **Números sem repetição** — cada sorteio é único.
+* 📄 **Histórico de sorteados** — exibe todos os números já tirados.
+* 🔄 **Reiniciar sorteio** — limpa tudo e começa novamente.
+* 🌗 **Tema claro e escuro** — alternância suave entre os modos.
+* 📱 **Interface responsiva** — perfeita para desktop, tablet e celular.
+* 🎨 **Layout moderno** — visual limpo e profissional.
+
+> 🔇 *Este projeto **não possui som**, como solicitado.*
+
+---
+
+## 🌗 Temas Disponíveis
+
+### ☀️ Tema Claro
+
+Ideal para ambientes bem iluminados.
+
+### 🌙 Tema Escuro
+
+Mais confortável para uso noturno, reduz o cansaço visual.
+
+*(Se quiser, posso adicionar captura das duas versões para você colocar aqui.)*
+
+---
+
+## 🚀 Como usar
+
+1. Informe o **número inicial**.
+2. Informe o **número final**.
+3. Clique em **SORTEAR**.
+4. O resultado aparece na tela e é adicionado ao histórico.
+5. Use **REINICIAR** para começar novamente.
+6. Clique no ícone do tema para alternar entre claro/escuro.
+
+---
+
+## 📁 Estrutura do Projeto
+
+```
+📂 sorteador
+ ├── index.html
+ ├── style.css
+ └── script.js
+```
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* 🌐 HTML5
+* 🎨 CSS3
+* ⚙️ JavaScript (ES6)
+* 🌗 Suporte a temas (CSS + JS)
+
+---
+
+## 🧩 Possíveis melhorias futuras
+
+Se quiser, posso implementar para você:
+
+* 🎉 Animação ao sortear
+* 📦 Exportar histórico (TXT/CSV)
+* 📊 Estatísticas do sorteio
+* 🔢 Sorteios com quantidade definida (ex.: sortear 5 números de uma vez)
+* 🏆 Modo “loteria” com estilos personalizados
+
+---
+
+## ❤️ Contribuição
+
+O projeto é simples, livre e pode ser adaptado como quiser.
+Se quiser melhorar visual, experiência ou funções, posso te ajudar a implementar. 💙✨
+
+---
+
